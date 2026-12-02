@@ -1,58 +1,63 @@
-# AICTE-VAANI Sponsored Workshops Portal
+<div align="center">
 
-This repository consolidates the web portals for the AICTE-VAANI Sponsored National Workshops hosted by **Adamas University**, featuring both the Department of Computer Science & Engineering (CSE) and the Department of Electrical & Electronic Engineering (EEE).
+# Adamas University — AICTE-VAANI Workshops Portal
+
+**Combined Multi-Department Web Monorepo for CSE & EEE National Workshops**
+
+<p align="center">
+[![Live](https://img.shields.io/badge/Live-aicte--website--red.vercel.app-0ea5e9?style=flat-square&logo=vercel)](https://aicte-website-red.vercel.app) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs)
+</p>
+
+<p align="center"><a href="https://aicte-website-red.vercel.app"><strong>🚀 Launch Live Deployment → aicte-website-red.vercel.app</strong></a></p>
+
+</div>
 
 ---
 
-## 📁 Repository Structure
+## Overview
+
+Unified web repository housing both Adamas University **AICTE-VAANI Sponsored National Workshop** sites — pairing the Next.js/TypeScript EEE Semiconductor IC Design portal (`AICTE-Website-EEE/`) with the CSE Emerging Technologies workshop portal (`AICTE-Website-CSE/`).
+
+## Key Highlights
+
+- **`AICTE-Website-EEE/`**: Next.js 14 + TypeScript + Tailwind bilingual portal with interactive constellation canvas, dark/light toggle, and ATAL registration guide.
+- **`AICTE-Website-CSE/`**: Responsive HTML5/CSS3/JS portal for the Three-Day CSE National Workshop on Emerging Technologies.
+- **Vercel Monorepo Routing**: Configured via `vercel.json` for zero-config production deployment.
+
+## Tech Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **EEE Portal** | Next.js, React, TypeScript, Tailwind CSS |
+| **CSE Portal** | HTML5, CSS3, JavaScript |
+| **Hosting** | Vercel (`vercel.json` multi-route setup) |
+
+## Repository Structure
 
 ```text
-.
-├── AICTE-Website-CSE/    # Static HTML/CSS/JS portal for CSE Department Workshop
-├── AICTE-Website-EEE/    # Next.js 14 + Tailwind CSS + TypeScript portal for EEE Department Workshop
-├── package.json          # Root scripts to orchestrate EEE build and development
-├── vercel.json           # Vercel deployment configuration
-└── README.md
+AICTE-Website/
+├── .gitignore
+├── AICTE-Website-CSE/
+├── AICTE-Website-EEE/
+├── README.md
+├── package.json
+└── vercel.json
 ```
 
----
-
-## 🏛️ Projects Overview
-
-### 1. [Department of Electrical & Electronic Engineering (EEE)](./AICTE-Website-EEE)
-- **Topic:** Recent Trends in Semiconductor Devices, VLSI Design, and Microelectronics
-- **Stack:** Next.js 14, React 18, Tailwind CSS, TypeScript, Lucide React
-- **Features:** Interactive 3D constellation particle canvas, bilingual support (English/Bengali), dark/light mode themes, ATAL registration workflow.
-
-### 2. [Department of Computer Science & Engineering (CSE)](./AICTE-Website-CSE)
-- **Topic:** Three-Day National Workshop on Emerging Technologies
-- **Stack:** HTML5, CSS3, JavaScript, Tailwind CSS (CDN)
-- **Features:** Session timeline, speaker profiles, language toggle, and workshop brochure downloads.
-
----
-
-## 🚀 Quick Start (EEE Next.js Portal)
-
-From the repository root:
+## Quick Start
 
 ```bash
-# Install dependencies
-npm run postinstall
-
-# Start development server
+git clone https://github.com/SAPTARSHI-coder/AICTE-Website.git
+cd AICTE-Website
+npm install
 npm run dev
-
-# Run production build
-npm run build
-
-# Run linter
-npm run lint
 ```
-
-Or navigate directly to `AICTE-Website-EEE/` and run standard Next.js npm commands.
 
 ---
 
-## 🌐 Deploying to Vercel
-
-This repository is pre-configured with `vercel.json` and a root `package.json` to seamlessly build and deploy the Next.js application from the root directory.
+<div align="center">
+  Built by <a href="https://saptarshisadhu.in"><strong>Saptarshi Sadhu</strong></a> ·
+  <a href="https://github.com/SAPTARSHI-coder">GitHub</a> ·
+  <a href="https://orcid.org/0009-0009-7505-1973">ORCID</a> ·
+  <a href="https://www.linkedin.com/in/saptarshi-sadhu/">LinkedIn</a>
+</div>
